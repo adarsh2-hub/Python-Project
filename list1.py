@@ -1,0 +1,12 @@
+list=[]
+list.append("Gagan")
+list.append("Harish")
+list.append("Venktesh")
+list.append("Timmanna")
+list.append("Goommaa")
+list.remove("Goommaa")
+list.copy()
+list.index("Gagan")
+list.pop()
+list.sort()
+print(list)
